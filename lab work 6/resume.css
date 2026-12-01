@@ -1,0 +1,55 @@
+.body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.resume-container {
+    display: flex;
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+    background: #2c3e50;
+    color: #white;
+    color: #fff;
+    flex: 1;
+    padding: 30px;
+}
+
+.sidebar h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.job-title {
+    color: #1abc9c;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.sidebar h3, .main-content h2 {
+    border-bottom: 2px solid #1abc9c;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.main-content {
+    flex: 2;
+    padding: 30px;
+    color: #333;
+}
+
+.job, .edu {
+    margin-bottom: 20px;
+}
+
+.company, .school {
+    font-style: italic;
+    color: #777;
+    font-size: 14px;
+}
