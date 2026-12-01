@@ -1,0 +1,35 @@
+.container{
+    display: flex;
+    justify-content: center;
+    border: 2px solid rgb(131, 39, 54);
+    height: 700px;
+    border-radius: 15px;
+    flex-wrap: center;
+    align-content: flex;
+    column-gap: 3em;
+    row-gap: 2em;
+  
+}
+.box{
+    width: 200px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+    align-content: center;
+    flex-wrap: wrap-reverse;
+    
+}
+#box1{
+    background-color: rgb(27, 92, 92);
+
+}
+#box2{
+    background-color: rgb(219, 168, 105);
+}
+#box3{
+    background-color: rgb(105, 105, 236);
+}
+#box4{
+    background-color: rgb(49, 124, 89);
+}
