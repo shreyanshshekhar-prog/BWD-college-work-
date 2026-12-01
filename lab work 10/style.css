@@ -1,0 +1,33 @@
+body{
+    margin: 0px;
+}
+main{
+    margin left: 20px;
+    margin right: 20px;
+    
+}
+h1{
+    
+    text-align: center ;
+}
+.navbar ul{
+    list-style-type: none;
+    background-color: rgb(183, 199, 183);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+.navbar a{
+    color: rgb(231, 160, 160);
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: centre;
+}
+.navbar a:hover{
+    background-image:https://www.google.com/imgres?q=web%20development%20image&imgurl=https%3A%2F%2Fmojodesign.io%2Fwp-content%2Fuploads%2F2023%2F12%2FScreenshot_7.jpeg&imgrefurl=https%3A%2F%2Fmojodesign.io%2Fwebsite-development-navigating-the-digital-landscape%2F&docid=g2grC0aiYfaONM&tbnid=pgHErobEyFwtNM&vet=12ahUKEwiS0_S-8uCWAxUyT2wGHcIELbQQnPAOegUI5QEQAA..i&w=983&h=563&hcb=2&ved=2ahUKEwiS0_S-8uCWAxUyT2wGHcIELbQQnPAOegUI5QEQAA ;
+
+}
+.navbar li{
+    float: left;
+}
